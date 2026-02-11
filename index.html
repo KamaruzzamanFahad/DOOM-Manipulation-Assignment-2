@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="maincontiner" style="position: relative;">
+
+    <!-- <div id="modal" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); display: flex; align-items: center; justify-content: center; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+  <div style="background: white; border-radius: 8px; width: 90%; max-width: 600px; position: relative; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);">
+    <div style="padding: 24px; border-bottom: 1px solid #e5e7eb;">
+      <h2 style="margin: 0; font-size: 20px; font-weight: 600; color: #1f2937;">Cocktail glass</h2>
+      <button style="position: absolute; top: 16px; right: 16px; background: none; border: none; font-size: 24px; color: #9ca3af; cursor: pointer; padding: 0; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center;">×</button>
+    </div>
+    <div style="padding: 24px;">
+      <img src="https://via.placeholder.com/560x280/2c3e50/ffffff?text=Cocktail+Glass" style="width: 100%; height: auto; border-radius: 8px; display: block;">
+      <div style="margin-top: 24px;">
+        <h3 style="margin: 0 0 16px 0; font-size: 16px; font-weight: 600; color: #1f2937;">Details</h3>
+        <div style="margin-bottom: 12px;">
+          <span style="color: #6b7280; font-size: 14px;">Category: </span>
+          <span style="color: #1f2937; font-size: 14px; font-weight: 600;">Ordinary Drink</span>
+        </div>
+        <div style="margin-bottom: 16px;">
+          <span style="color: #6b7280; font-size: 14px;">Alcoholic: </span>
+          <span style="color: #1f2937; font-size: 14px; font-weight: 600;">Alcoholic</span>
+        </div>
+        <p style="margin: 0; color: #4b5563; font-size: 14px; line-height: 1.6;">Stir all ingredients (except orange peel) with ice and strain into a cocktail glass. Add the twist of orange peel and serve.</p>
+      </div>
+    </div>
+    <div style="padding: 16px 24px; border-top: 1px solid #e5e7eb; display: flex; justify-content: space-between; align-items: center;">
+      <span style="color: #ef4444; font-size: 14px;">mihacker41@gmail.com</span>
+      <button style="background: #6b7280; color: white; border: none; padding: 8px 24px; border-radius: 4px; font-size: 14px; font-weight: 500; cursor: pointer;">Close</button>
+    </div>
+  </div>
+</div> -->
+
+    <div style="display: flex; justify-content: center; align-items: center; margin-top: 20px;">
+        <input id="searchInput" style="padding: 8px; border: 1px solid #000; border-radius: 5px;" placeholder="Enter Search Text" type="text">
+        <button onclick="handleSearch()" style="padding: 8px; border: 1px solid #000; border-radius: 5px;">Submit</button>
+    </div>
+
+    <div style="display: flex;  margin-top: 20px;">
+
+        <div id="itemcontainer" style="display: flex; flex-wrap: wrap; gap: 20px; padding-left: 30px; justify-content: center; align-items: center; margin-top: 20px; width: 80%;">
+
+            <!-- <div style="display: flex; flex-direction: column; align-items: center; gap: 5px; width: 300px; border: 1px solid #000; border-radius: 5px;">
+                <img style="width: 300px; height: 300px;" src="https://picsum.photos/seed/picsum/500/500" alt="">
+                <p>Name</p>
+                <p>Catagory</p>
+                <p>Instraction</p>
+                <div style="display: flex; justify-content: center; align-items: center; gap: 5px;">
+                    <button style="padding: 5px; border: 1px solid #000; border-radius: 5px;">Add to Group</button>
+                    <button style="padding: 5px; border: 1px solid #000; border-radius: 5px;">Detils</button>
+                </div>
+            </div> -->
+
+            
+        </div>
+
+        <div id="summarycontainer" style="display: flex; flex-direction: column; justify-content: start; align-items: center; margin-top: 20px; width: 20%;">
+            <h1>Total Cart <span>0</span></h1> 
+            <table style="width: 100%; margin-top: 20px; border-collapse: collapse;">
+    <thead>
+        <tr>
+            <th style="width: 5%; font-weight: bold; padding: 10px; text-align: left;">SL</th>
+            <th style="width: 15%; font-weight: bold; padding: 10px; text-align: left;">Img</th>
+            <th style="width: 40%; font-weight: bold; padding: 10px; text-align: left;">Name</th>
+        </tr>
+    </thead>
+    <tbody id="cartTableBody">
+       
+       
+    </tbody>
+</table>
+        </div>
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
