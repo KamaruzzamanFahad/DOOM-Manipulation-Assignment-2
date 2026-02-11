@@ -65,7 +65,7 @@ let sl = 0;
 
 const addToCart = (item) => {
     if (sl >= 7) {
-        alert("You can only add 6 items to the cart");
+        alert("You can only add 7 items to the cart");
         return;
     }
     sl++;
